@@ -1,0 +1,6 @@
+# SYNTHETIC preamplifier-gain demonstration data; not for compliance use.
+freq_mhz,value_db
+30,18.0
+100,19.0
+1000,21.0
+6000,22.0

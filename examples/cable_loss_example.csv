@@ -1,0 +1,6 @@
+# SYNTHETIC cable-loss demonstration data; not for compliance use.
+freq_mhz,value_db
+30,0.5
+100,0.8
+1000,2.0
+6000,3.0
